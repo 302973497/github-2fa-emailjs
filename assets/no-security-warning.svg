@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="154" viewBox="0 0 1360 154" role="img" aria-label="警告：本仓库的项目没有任何安全可言，仅适用于没有任何价值的GitHub账号，出事请自行承担责任。">
+  <rect x="2" y="2" width="1356" height="150" rx="18" fill="#fff1f1" stroke="#e53935" stroke-width="4"/>
+  <text x="680" y="62" text-anchor="middle" fill="#d00000" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="36" font-weight="800">本仓库的项目没有任何安全可言，</text>
+  <text x="680" y="113" text-anchor="middle" fill="#d00000" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="31" font-weight="800">仅适用于没有任何价值的GitHub账号，出事请自行承担责任。</text>
+</svg>
